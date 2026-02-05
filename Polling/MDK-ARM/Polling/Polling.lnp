@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"polling\startup_stm32f103xb.o"
+"polling\main.o"
+"polling\stm32f1xx_it.o"
+"polling\stm32f1xx_hal_msp.o"
+"polling\stm32f1xx_hal_gpio_ex.o"
+"polling\stm32f1xx_hal_i2c.o"
+"polling\stm32f1xx_hal.o"
+"polling\stm32f1xx_hal_rcc.o"
+"polling\stm32f1xx_hal_rcc_ex.o"
+"polling\stm32f1xx_hal_gpio.o"
+"polling\stm32f1xx_hal_dma.o"
+"polling\stm32f1xx_hal_cortex.o"
+"polling\stm32f1xx_hal_pwr.o"
+"polling\stm32f1xx_hal_flash.o"
+"polling\stm32f1xx_hal_flash_ex.o"
+"polling\stm32f1xx_hal_exti.o"
+"polling\stm32f1xx_hal_tim.o"
+"polling\stm32f1xx_hal_tim_ex.o"
+"polling\stm32f1xx_hal_uart.o"
+"polling\system_stm32f1xx.o"
+--strict --scatter "Polling\Polling.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Polling.map" -o Polling\Polling.axf
